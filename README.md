@@ -45,10 +45,6 @@ On Linux or macOS:
 
 Enter `park`, then enter a space number from 1 to 10 and a plate number such as `KA67AB1234`. Use `viewall` to see the current parking lot.
 
-## Project file
-
-- `main.c` — Program source code
-
 ## Notes
 
 Parking information is stored in memory and is cleared when the program exits. Use plate numbers of up to 9 characters to fit the current storage array. Parking in an occupied space overwrites its existing plate.
